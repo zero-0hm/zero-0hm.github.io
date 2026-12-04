@@ -239,3 +239,27 @@ body.zh-en{--font:'Inter','Segoe UI',Tahoma,sans-serif;font-family:var(--font)}
   .zh-en .zh-hero-product{right:auto;direction:ltr;-webkit-mask-image:radial-gradient(ellipse 60% 70% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 60% 70% at 50% 50%,#000 55%,transparent 100%)}
   .zh-en .zh-hero{text-align:center}
 }
+
+/* =====================================================
+   Mobile / tablet (≤991px) – both languages
+   header: [language | logo (center) | hamburger]
+   footer: everything centered
+   ===================================================== */
+@media (max-width:991px){
+  .zh-nav .zh-wrap,.zh-en .zh-nav .zh-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;direction:ltr;padding-block:.5rem;row-gap:0}
+  .zh-nav .zh-nav-tools,.zh-en .zh-nav .zh-nav-tools{grid-column:1;grid-row:1;justify-self:start;order:0;margin:0}
+  .zh-nav .zh-brand,.zh-en .zh-nav .zh-brand{grid-column:2;grid-row:1;justify-self:center;order:0;margin:0}
+  .zh-nav .navbar-toggler,.zh-en .zh-nav .navbar-toggler{grid-column:3;grid-row:1;justify-self:end;order:0;margin:0}
+  .zh-nav #mainNav{grid-column:1 / -1;grid-row:2;direction:rtl;text-align:right;order:0;border-top:1px solid #e6edf8;margin-top:.5rem}
+  .zh-en .zh-nav #mainNav{direction:ltr;text-align:left}
+  .zh-nav .zh-menu{align-items:stretch;width:100%}
+  .zh-nav .zh-menu .nav-link{padding:.6rem .4rem}
+
+  .zh-footer .zh-contacts{flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;text-align:center}
+  .zh-footer .zh-foot-logo,.zh-en .zh-footer .zh-foot-logo{order:-1}
+  .zh-footer .zh-contact,.zh-en .zh-footer .zh-contact{border:0;padding:0;flex:none;justify-content:center;text-align:center}
+  .zh-footer .zh-copy-in{flex-direction:column;gap:.7rem;text-align:center}
+  .zh-footer .zh-copy-in>span:nth-child(2){flex:none;order:2}
+  .zh-footer .zh-copy-in .zh-social{order:1;justify-content:center}
+  .zh-footer .zh-copy-gap{display:none}
+}
